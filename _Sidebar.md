@@ -12,6 +12,7 @@ mqtt-spy
 * [Logging](Logging)
 * [Dependencies](Dependencies)
 * [Downloads](Downloads)
+* [FAQs](FAQs)
 
 mqtt-spy-daemon
 * [Overview](DaemonOverview)

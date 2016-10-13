@@ -9,3 +9,10 @@ The following fields are required:
   * Client certificate file
   * Client key file
   * Client key in PEM format: selected
+
+## Error: Could not find or load main class pl.baczkowicz.mqttspy.Main ##
+
+The most likely cause of this error is missing JavaFX support on your operating system. Depending on the OS you need to take different actions:
+  * Raspbian: please look at https://github.com/eclipse/paho.mqtt-spy/issues/5
+  * Ubuntu with OpenJDK: ```apt-get install openjfx```, for more info see issue #88 (https://github.com/kamilfb/mqtt-spy/issues/88)
+  * Or just install Oracle JRE/JDK (for example: http://stackoverflow.com/questions/32040720/how-to-find-root-of-could-not-find-or-load-main-class-error-when-running-jar)

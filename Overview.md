@@ -4,7 +4,10 @@ mqtt-spy is probably one of the most advanced open source utilities for publishi
 
 For a brief overview of the functionality take a look at the [mqtt-spy blog post](http://www.hivemq.com/blog/mqtt-toolbox-mqtt-spy) (part of the [MQTT Toolbox series](http://www.hivemq.com/blog/category/mqtt-toolbox/)).
 
-Recently, mqtt-spy featured in an Eclipse IoT virtual meet-up (57min): https://www.youtube.com/watch?v=vLrx62MT5_Q
+Recently, mqtt-spy featured in:
+
+  * Eclipse IoT virtual meet-up (57min): https://www.youtube.com/watch?v=vLrx62MT5_Q
+  * ThingMonk IoT conference (24min): https://www.youtube.com/watch?v=OTbpUbTO5_I
 
 Don't forget to check out the [getting started](GettingStarted) wiki page.
 

@@ -50,6 +50,8 @@ Then, run the java executable (found in the bin directory of the JRE) with the m
 
 ### Windows ###
 
+Note: versions of Java and mqtt-spy shown below are only examples - always use the latest versions
+
 `"C:\Program Files\Java\jdk1.8.0_51\bin\java.exe" -jar mqtt-spy-0.3.0-jar-with-dependencies.jar`
 
 or
@@ -62,6 +64,8 @@ You can also create a Windows shortcut, which you can then pin to your "Start Me
 
 ### Linux ###
 
+Note: versions of Java and mqtt-spy shown below are only examples - always use the latest versions
+
 `/usr/local/java/jdk1.8.0_51/jre/bin/java -jar mqtt-spy-0.3.0-jar-with-dependencies.jar`
 
 # Running with additional JARs on the classpath #
@@ -72,12 +76,16 @@ Below are examples of how to do it in Windows and Linux. Make sure you run this 
 
 ### Windows (with default Java) ###
 
+Note: versions of Java and mqtt-spy shown below are only examples - always use the latest versions
+
 ```
 java -cp mqtt-spy-0.3.0-jar-with-dependencies.jar;lib\xmlsec-1.5.5.jar;lib\commons-logging-1.1.1.jar
 pl.baczkowicz.mqttspy.Main
 ```
 
 ### Linux (with custom Java) ###
+
+Note: versions of Java and mqtt-spy shown below are only examples - always use the latest versions
 
 ```
 /usr/local/java/jre1.8.0_51/bin/java -cp
@@ -90,6 +98,8 @@ pl.baczkowicz.mqttspy.Main
 To start mqtt-spy with a custom location for the configuration file, use the "--configuration" parameter (as shown in the example below).
 
 ### Windows (with default Java) ###
+
+Note: versions of Java and mqtt-spy shown below are only examples - always use the latest versions
 
 ```
 java -cp mqtt-spy-0.3.0-jar-with-dependencies.jar pl.baczkowicz.mqttspy.Main --configuration="C:\mqtt-spy\labs.xml"

@@ -40,6 +40,8 @@ To start mqtt-spy from the command line, using the default version of Java, use 
 
 Note: this assumes your jar file is in your current folder/directory from which you are running this command.
 
+Note: the above version of mqtt-spy is only an example of how to run it - always use the latest from the Downloads section
+
 # Running with custom Java version #
 
 If for any reason you don't want to install Java 8 as your default Java, just download the tar.gz distribution from the provided link (see the Introduction).

@@ -20,6 +20,9 @@ If you have an older version, and you want to keep it as the default one, or you
 
 For instructions in French see the 'Espionner des thèmes MQTT' blog post kindly written by Bernard - http://blogs.media-tips.com/bernard.opic/2015/01/25/espionner-des-themes-mqtt/.
 
+# Download #
+Make sure you download the latest version of mqtt-spy from https://github.com/eclipse/paho.mqtt-spy/wiki/Downloads.
+
 # Running with default Java #
 ### Ways of starting mqtt-spy ###
 
